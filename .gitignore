@@ -1,0 +1,35 @@
+# OS & Editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*~
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# Node
+node_modules/
+.angular/
+dist/
+build/
+.turbo/
+npm-debug.log*
+yarn-error.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+venv/
+.venv/
+*.sqlite3
+
+# Logs & Temp
+logs/
+*.log
+tmp/
+temp/
